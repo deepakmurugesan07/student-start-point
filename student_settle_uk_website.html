@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>StartPoint UK</title>
+<meta name="description" content="StartPoint UK helps international students settle in the UK with services including accommodation assistance, airport pickup, SIM cards, bank account setup, city orientation, and part-time job guidance.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;margin:0;background:#f4f7ff;color:#333}
+header{background:linear-gradient(90deg,#1e3a8a,#2563eb);color:white;padding:25px;text-align:center}
+nav{display:flex;justify-content:center;gap:25px;margin-top:10px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:500}
+.hero{padding:80px 20px;text-align:center;background:white}
+.hero h1{font-size:42px;margin-bottom:10px}
+.hero p{font-size:18px;color:#555;max-width:650px;margin:auto}
+.btn{display:inline-block;margin-top:25px;padding:14px 30px;background:#2563eb;color:white;border-radius:30px;text-decoration:none;font-weight:600}
+.section{padding:70px 20px;max-width:1100px;margin:auto}
+.section h2{text-align:center;margin-bottom:40px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.card{background:white;padding:25px;border-radius:15px;box-shadow:0 8px 25px rgba(0,0,0,0.08);transition:0.3s}
+.card:hover{transform:translateY(-5px)}
+.card h3{margin-top:0;color:#1e3a8a}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px}
+.booking{max-width:600px;margin:auto;background:white;padding:35px;border-radius:15px;box-shadow:0 8px 25px rgba(0,0,0,0.08)}
+.booking input,.booking select,.booking textarea{width:100%;padding:12px;margin-top:10px;margin-bottom:20px;border-radius:8px;border:1px solid #ddd;font-family:Poppins}
+.booking button{width:100%;padding:14px;background:#2563eb;color:white;border:none;border-radius:30px;font-size:16px;font-weight:600;cursor:pointer}
+footer{background:#111;color:white;text-align:center;padding:25px;margin-top:60px}
+.small{color:#777;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>
+<h1>StartPoint UK</h1>
+<p>Helping International Students Settle Smoothly in the UK</p>
+<nav>
+<a href="#services">Services</a>
+<a href="#how">How It Works</a>
+<a href="#book">Book Help</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Arrive in the UK With Confidence</h1>
+<p>StartPoint UK supports international students with accommodation guidance, airport pickup coordination, SIM cards, and settling into student life.</p>
+<a class="btn" href="#book">Book Student Support</a>
+</section>
+
+<section id="services" class="section">
+<h2>Our Student Services</h2>
+<div class="services">
+<div class="card">
+<h3>Accommodation Assistance</h3>
+<p>We help you find safe and affordable student rooms or shared housing before arrival.</p>
+</div>
+<div class="card">
+<h3>Airport Pickup Coordination</h3>
+<p>Guidance and transport coordination so you can travel easily from the airport to your accommodation.</p>
+</div>
+<div class="card">
+<h3>SIM Card & Connectivity</h3>
+<p>We help you get connected quickly with UK SIM cards and mobile data.</p>
+</div>
+<div class="card">
+<h3>Bank Account Setup</h3>
+<p>Step-by-step guidance to open a UK bank account as an international student.</p>
+</div>
+<div class="card">
+<h3>City Orientation</h3>
+<p>Learn transport, supermarkets, and important places near your university.</p>
+</div>
+<div class="card">
+<h3>Part-Time Job Guidance</h3>
+<p>Support with CV preparation and tips for finding student jobs.</p>
+</div>
+</div>
+</section>
+
+<section id="how" class="section">
+<h2>How Our Service Works</h2>
+<div class="steps">
+<div class="card">
+<h3>1. Submit Booking</h3>
+<p>Fill out the booking form with your arrival details and the help you need.</p>
+</div>
+<div class="card">
+<h3>2. We Contact You</h3>
+<p>Our team will contact you to confirm services and guide your preparation.</p>
+</div>
+<div class="card">
+<h3>3. Arrive Stress-Free</h3>
+<p>When you arrive, we guide you step-by-step so you can settle comfortably.</p>
+</div>
+</div>
+</section>
+
+<section id="book" class="section">
+<h2>Book Student Support</h2>
+<div class="booking">
+<form action="https://formspree.io/f/yourcode" method="POST">
+<label>Full Name</label>
+<input type="text" placeholder="Your name" required>
+
+<label>Email</label>
+<input type="email" placeholder="Your email" required>
+
+<label>WhatsApp Number</label>
+<input type="tel" placeholder="+44 1234 567890" value="+44 7900 295181" required>
+
+<label>Arrival City</label>
+<input type="text" placeholder="Example: London" required>
+
+<label>Arrival Date</label>
+<input type="date" required>
+
+<label>Service Needed</label>
+<select>
+<option>Accommodation Help</option>
+<option>Airport Pickup</option>
+<option>SIM Card Setup</option>
+<option>Bank Account Help</option>
+<option>City Orientation</option>
+<option>Part-Time Job Guidance</option>
+</select>
+
+<label>Message</label>
+<textarea rows="4" placeholder="Tell us what help you need"></textarea>
+
+<button type="submit">Submit Booking</button>
+<p class="small">After submitting, our team will contact you within 24 hours.</p>
+</form>
+<p>📧 Email: studentstartpoint@gmail.com</p>
+<p>📱 WhatsApp: +44 7900 295181</p>
+</div>
+</section>
+
+<footer>
+<p>© 2026 StartPoint UK</p>
+<p class="small">StartPoint UK is a dedicated support platform helping international students arriving in the United Kingdom with accommodation, transport, and settlement services.</p>
+</footer>
+
+</body>
+</html>
